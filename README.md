@@ -2,7 +2,7 @@
 
 Script Python3 untuk mengunduh video dan audio dari **YouTube** dan **X (Twitter)** — juga situs lain yang didukung `yt-dlp` (TikTok, Instagram, Facebook, dll, tinggal masukkan URL-nya). Mendukung download satu item maupun banyak sekaligus (termasuk playlist), berbagai format audio, potong durasi, folder penyimpanan bisa dikustomisasi, riwayat otomatis anti-duplikat, verifikasi hasil download, mode interaktif maupun CLI non-interaktif, dan pengaturan yang bisa disimpan.
 
-## ✨ Fitur
+## ✨ Fitur isi 
 
 **Download**
 - Video dari YouTube, X (Twitter), dan situs lain yang didukung `yt-dlp`
